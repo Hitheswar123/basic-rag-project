@@ -14,9 +14,9 @@ create .env file in root
 Add Groq API key in GROQ_API_KEY variable in .env file
 
 # How to Run the script
--Clone the Repo in to local
--Install uv package in terminal using pip install uv
--Run uv sync
--Change the Query or make it run time using input query
--Run uv run src/rag.py
+- Clone the Repo in to local
+- Install uv package in terminal using pip install uv
+- Run uv sync
+- Change the Query or make it run time using input query
+- Run uv run src/rag.py
 
