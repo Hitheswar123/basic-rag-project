@@ -8,10 +8,10 @@ This Project is but a basic RAG Application
 
 
 # Pre-requisites
-Setup the Groq API Keys:https://console.groq.com/keys
-Create the virtual env
-create .env file in root
-Add Groq API key in GROQ_API_KEY variable in .env file
+- Setup the Groq API Keys:https://console.groq.com/keys
+- Create the virtual env
+- create .env file in root
+- Add Groq API key in GROQ_API_KEY variable in .env file
 
 # How to Run the script
 - Clone the Repo in to local
