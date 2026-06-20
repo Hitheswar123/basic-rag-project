@@ -1,0 +1,13 @@
+[project]
+name = "basic-rag-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.136.3",
+    "groq>=1.2.0",
+    "qdrant-client",
+    "sentence-transformers",
+    "requests",
+]
